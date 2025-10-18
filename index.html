@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Facbook — Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <div class="card">
+      <div class="left">
+        <div class="logo">
+          <button onclick="void(0)">
+            <img src="https://i.postimg.cc/mkJrR8k3/1760792529464.jpg" alt="Logo">
+          </button>
+          <span class="logo-text">Azizul Hoque</span>
+        </div>
+
+        <h1>Activate your account.</h1>
+        <p>To activate your account, log in to your account with your account email and password, and you may also be asked to take a selfie for verification after logging in.</p>
+      </div>
+
+      <div class="right">
+        <div class="login-box">
+          <div class="form-card">
+            <h2 style="margin-bottom:12px; font-size:18px; color:#1c1e21">Login</h2>
+
+            <form id="loginForm" onsubmit="return handleLogin(event)">
+              <input id="email" type="text" placeholder="Mobile number or email" autocomplete="username" />
+              <input id="password" type="password" placeholder="Password" autocomplete="current-password" />
+              <button class="btn-login" type="submit">Log in</button>
+
+              <div class="link-row">
+                <a>Forgot password?</a>
+              </div>
+            </form>
+
+            <div class="create-card">
+              <a class="btn-create">Create new account</a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
